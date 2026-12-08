@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 2026120802,
+  "revision": 2026120803,
   "calibration": {
     "jamRatio": 1.0,
     "updatedAt": "2026-09-04",
@@ -120,7 +120,7 @@
       "region": "北北基",
       "effectiveFrom": "2027-04-01",
       "timezone": "Asia/Taipei",
-      "flagFall": { "meters": 1250, "fare": 101 },
+      "flagFall": { "meters": 1250, "fare": 100 },
       "distanceIncrement": { "meters": 200, "fare": 5 },
       "delayIncrement": { "seconds": 60, "fare": 5, "belowSpeedKmh": 5 },
       "nightSurcharge": { "startHour": 23, "endHour": 6, "fare": 30 },
