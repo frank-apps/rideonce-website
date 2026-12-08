@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "revision": 2026120801,
+  "templates": [
+    {
+      "id": "uber",
+      "querySchemes": ["uber"],
+      "openURL": null,
+      "urlTemplate": "https://m.uber.com/ul/?action=setPickup&pickup[latitude]={origin.lat}&pickup[longitude]={origin.lng}&pickup[formatted_address]={origin.name}&dropoff[latitude]={dest.lat}&dropoff[longitude]={dest.lng}&dropoff[nickname]={dest.name}",
+      "appStoreURL": "https://apps.apple.com/app/id368677368",
+      "prefillMode": "template"
+    },
+    {
+      "id": "yoxi",
+      "querySchemes": [],
+      "openURL": "https://www.yoxi.app/appInfo/passenger",
+      "urlTemplate": null,
+      "appStoreURL": "https://apps.apple.com/app/id1521393667",
+      "prefillMode": "openApp"
+    },
+    {
+      "id": "linego",
+      "querySchemes": [],
+      "openURL": "line3rdp.com.taxigo.taxigo-rider-ios://",
+      "openURLs": [
+        "line3rdp.com.taxigo.taxigo-rider-ios://",
+        "line3rdp.com.taxigo.rider://",
+        "com.taxigo.taxigo-rider-ios://",
+        "com.taxigo.rider://",
+        "taxigo://",
+        "taxigorider://",
+        "linego://"
+      ],
+      "urlTemplate": null,
+      "appStoreURL": "https://apps.apple.com/app/id1538897906",
+      "prefillMode": "openApp"
+    },
+    {
+      "id": "bolt",
+      "querySchemes": ["bolt"],
+      "openURL": "bolt://",
+      "urlTemplate": null,
+      "appStoreURL": "https://apps.apple.com/app/id675033630",
+      "prefillMode": "openApp"
+    },
+    {
+      "id": "taiwan_taxi_55688",
+      "querySchemes": [],
+      "openURL": "my55688://",
+      "openURLs": [
+        "my55688://",
+        "tw.com.taiwantaxi.CallStation://",
+        "taiwantaxi://",
+        "55688://",
+        "dbx.taiwantaxi://",
+        "twtaxi://"
+      ],
+      "urlTemplate": null,
+      "appStoreURL": "https://apps.apple.com/app/id579255069",
+      "prefillMode": "openApp"
+    }
+  ]
+}

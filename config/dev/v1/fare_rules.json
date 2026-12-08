@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 2,
+  "revision": 2026120801,
+  "calibration": {
+    "jamRatio": 1.0,
+    "updatedAt": "2026-09-04",
+    "notes": "A8 初值；platformFactors 對齊各 App 折扣前固定車資（原價），不是折後。officeCalendar＝人事總處 115／116 年辦公日曆（2026–2027，無補班）；validThrough 2027-12-31，2028 年前須再匯入 https://www.dgpa.gov.tw/information?uid=41&pid=12573 https://www.dgpa.gov.tw/information?uid=30&pid=12982",
+    "range": {
+      "distanceMetersPad": 200,
+      "delaySecondsPadOffPeak": 60,
+      "delaySecondsPadPeakFactor": 0.25,
+      "jamRatioPeakThreshold": 0.15,
+      "peakHours": [7, 8, 17, 18],
+      "officeCalendar": {
+        "validThrough": "2027-12-31",
+        "holidays": [
+          "2026-01-01",
+          "2026-02-16",
+          "2026-02-17",
+          "2026-02-18",
+          "2026-02-19",
+          "2026-02-20",
+          "2026-02-27",
+          "2026-04-03",
+          "2026-04-06",
+          "2026-05-01",
+          "2026-06-19",
+          "2026-09-25",
+          "2026-09-28",
+          "2026-10-09",
+          "2026-10-26",
+          "2026-12-25",
+          "2027-01-01",
+          "2027-02-04",
+          "2027-02-05",
+          "2027-02-08",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-03-01",
+          "2027-04-05",
+          "2027-04-06",
+          "2027-04-30",
+          "2027-06-09",
+          "2027-09-15",
+          "2027-09-28",
+          "2027-10-11",
+          "2027-10-25",
+          "2027-12-24",
+          "2027-12-31"
+        ],
+        "makeupWorkdays": []
+      },
+      "snapTo": 5,
+      "minHalfWidth": 5,
+      "maxHalfWidthAbsolute": 80,
+      "maxHalfWidthRatio": 0.12
+    },
+    "platformFactors": {
+      "uber": { "low": 1.08, "high": 1.22 },
+      "yoxi": { "low": 1.05, "high": 1.18 },
+      "linego": { "low": 1.06, "high": 1.20 },
+      "bolt": { "low": 1.04, "high": 1.16 },
+      "taiwan_taxi_55688": { "low": 1.07, "high": 1.19 }
+    }
+  },
+  "rules": [
+    {
+      "id": "tpe-ntp-kee",
+      "region": "北北基",
+      "effectiveFrom": "2023-04-01",
+      "timezone": "Asia/Taipei",
+      "flagFall": {
+        "meters": 1250,
+        "fare": 85
+      },
+      "distanceIncrement": {
+        "meters": 200,
+        "fare": 5
+      },
+      "delayIncrement": {
+        "seconds": 60,
+        "fare": 5,
+        "belowSpeedKmh": 5
+      },
+      "nightSurcharge": {
+        "startHour": 23,
+        "endHour": 6,
+        "fare": 20
+      },
+      "lunarNewYearSurcharge": {
+        "fare": 30,
+        "periods": [
+          {
+            "start": "2025-01-25",
+            "end": "2025-02-02"
+          },
+          {
+            "start": "2026-02-14",
+            "end": "2026-02-22"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tpe-ntp-kee",
+      "region": "北北基",
+      "effectiveFrom": "2027-02-01",
+      "timezone": "Asia/Taipei",
+      "flagFall": { "meters": 1250, "fare": 85 },
+      "distanceIncrement": { "meters": 200, "fare": 5 },
+      "delayIncrement": { "seconds": 60, "fare": 5, "belowSpeedKmh": 5 },
+      "nightSurcharge": { "startHour": 23, "endHour": 6, "fare": 20 },
+      "lunarNewYearSurcharge": {
+        "fare": 50,
+        "periods": [{ "start": "2027-02-01", "end": "2027-02-10" }]
+      }
+    },
+    {
+      "id": "tpe-ntp-kee",
+      "region": "北北基",
+      "effectiveFrom": "2027-04-01",
+      "timezone": "Asia/Taipei",
+      "flagFall": { "meters": 1250, "fare": 100 },
+      "distanceIncrement": { "meters": 200, "fare": 5 },
+      "delayIncrement": { "seconds": 60, "fare": 5, "belowSpeedKmh": 5 },
+      "nightSurcharge": { "startHour": 23, "endHour": 6, "fare": 30 },
+      "lunarNewYearSurcharge": {
+        "fare": 50,
+        "periods": [{ "start": "2027-02-01", "end": "2027-02-10" }]
+      }
+    },
+    {
+      "id": "tyo",
+      "region": "桃園市",
+      "effectiveFrom": "2023-04-01",
+      "timezone": "Asia/Taipei",
+      "flagFall": { "meters": 1250, "fare": 90 },
+      "distanceIncrement": { "meters": 200, "fare": 5 },
+      "delayIncrement": { "seconds": 80, "fare": 5, "belowSpeedKmh": 5 },
+      "nightSurcharge": { "type": "none" },
+      "lunarNewYearSurcharge": {
+        "fare": 50,
+        "periods": [
+          { "start": "2026-02-13", "end": "2026-02-22" },
+          { "start": "2027-02-04", "end": "2027-02-10" }
+        ]
+      }
+    },
+    {
+      "id": "txg",
+      "region": "臺中市",
+      "effectiveFrom": "2023-08-01",
+      "timezone": "Asia/Taipei",
+      "flagFall": { "meters": 1250, "fare": 85 },
+      "distanceIncrement": { "meters": 200, "fare": 5 },
+      "delayIncrement": { "seconds": 60, "fare": 5, "belowSpeedKmh": 5 },
+      "nightSurcharge": { "type": "flat", "startHour": 23, "endHour": 6, "fare": 20 },
+      "lunarNewYearSurcharge": {
+        "fare": 50,
+        "periods": [
+          { "start": "2026-02-14", "end": "2026-02-22" },
+          { "start": "2027-02-04", "end": "2027-02-10" }
+        ]
+      }
+    },
+    {
+      "id": "tnn",
+      "region": "臺南市",
+      "effectiveFrom": "2022-01-27",
+      "timezone": "Asia/Taipei",
+      "flagFall": { "meters": 1250, "fare": 85 },
+      "distanceIncrement": { "meters": 200, "fare": 5 },
+      "delayIncrement": { "seconds": 100, "fare": 5, "belowSpeedKmh": 5 },
+      "nightSurcharge": { "type": "percentage", "startHour": 23, "endHour": 6, "rate": 0.2 },
+      "lunarNewYearSurcharge": {
+        "fare": 50,
+        "periods": [
+          { "start": "2026-02-14", "end": "2026-02-22" },
+          { "start": "2027-02-04", "end": "2027-02-10" }
+        ]
+      }
+    },
+    {
+      "id": "khh",
+      "region": "高雄市",
+      "effectiveFrom": "2026-09-01",
+      "timezone": "Asia/Taipei",
+      "flagFall": { "meters": 1250, "fare": 85 },
+      "distanceIncrement": { "meters": 200, "fare": 5 },
+      "delayIncrement": { "seconds": 100, "fare": 5, "belowSpeedKmh": 5 },
+      "nightSurcharge": { "type": "percentage", "startHour": 23, "endHour": 6, "rate": 0.2 },
+      "lunarNewYearSurcharge": {
+        "fare": 50,
+        "periods": [
+          { "start": "2026-02-13", "end": "2026-02-22" },
+          { "start": "2027-02-04", "end": "2027-02-10" }
+        ]
+      }
+    },
+    {
+      "id": "hsz-city",
+      "region": "新竹市",
+      "effectiveFrom": "2019-12-01",
+      "timezone": "Asia/Taipei",
+      "flagFall": { "meters": 1250, "fare": 100 },
+      "distanceIncrement": { "meters": 200, "fare": 5 },
+      "delayIncrement": { "seconds": 80, "fare": 5, "belowSpeedKmh": 5 },
+      "nightSurcharge": { "type": "flat", "startHour": 23, "endHour": 6, "fare": 20 },
+      "lunarNewYearSurcharge": { "fare": 0, "periods": [] }
+    },
+    {
+      "id": "chg",
+      "region": "彰化縣",
+      "effectiveFrom": "2024-01-01",
+      "timezone": "Asia/Taipei",
+      "flagFall": { "meters": 1250, "fare": 85 },
+      "distanceIncrement": { "meters": 200, "fare": 5 },
+      "delayIncrement": { "seconds": 60, "fare": 5, "belowSpeedKmh": 5 },
+      "nightSurcharge": { "type": "flat", "startHour": 23, "endHour": 6, "fare": 20 },
+      "lunarNewYearSurcharge": {
+        "fare": 50,
+        "periods": [
+          { "start": "2026-02-14", "end": "2026-02-22" },
+          { "start": "2027-02-04", "end": "2027-02-10" }
+        ]
+      }
+    },
+    {
+      "id": "cyi-city",
+      "region": "嘉義市",
+      "effectiveFrom": "2022-05-01",
+      "timezone": "Asia/Taipei",
+      "flagFall": { "meters": 1250, "fare": 100 },
+      "distanceIncrement": { "meters": 220, "fare": 5 },
+      "delayIncrement": { "seconds": 100, "fare": 5, "belowSpeedKmh": 5 },
+      "nightSurcharge": { "type": "none", "startHour": 22, "endHour": 6 },
+      "nightSchedule": {
+        "flagFall": { "meters": 1250, "fare": 120 },
+        "distanceIncrement": { "meters": 220, "fare": 5 },
+        "delayIncrement": { "seconds": 100, "fare": 5, "belowSpeedKmh": 5 }
+      },
+      "lunarNewYearSurcharge": {
+        "fare": 50,
+        "allDayNightRate": true,
+        "periods": [
+          { "start": "2026-02-16", "end": "2026-02-22" },
+          { "start": "2027-02-04", "end": "2027-02-10" }
+        ]
+      }
+    },
+    {
+      "id": "pif",
+      "region": "屏東縣",
+      "effectiveFrom": "2026-01-01",
+      "timezone": "Asia/Taipei",
+      "flagFall": { "meters": 1000, "fare": 100 },
+      "distanceIncrement": { "meters": 200, "fare": 5 },
+      "delayIncrement": { "seconds": 100, "fare": 5, "belowSpeedKmh": 5 },
+      "nightSurcharge": { "type": "percentage", "startHour": 23, "endHour": 6, "rate": 0.2 },
+      "lunarNewYearSurcharge": {
+        "fare": 50,
+        "periods": [
+          { "start": "2026-02-13", "end": "2026-02-22" },
+          { "start": "2027-02-04", "end": "2027-02-10" }
+        ]
+      }
+    },
+    {
+      "id": "hua",
+      "region": "花蓮縣",
+      "effectiveFrom": "2023-01-01",
+      "timezone": "Asia/Taipei",
+      "flagFall": { "meters": 1000, "fare": 100 },
+      "distanceIncrement": { "meters": 230, "fare": 5 },
+      "delayIncrement": { "seconds": 120, "fare": 5, "belowSpeedKmh": 5 },
+      "nightSurcharge": { "type": "none", "startHour": 22, "endHour": 6 },
+      "nightSchedule": {
+        "flagFall": { "meters": 834, "fare": 100 },
+        "distanceIncrement": { "meters": 192, "fare": 5 },
+        "delayIncrement": { "seconds": 100, "fare": 5, "belowSpeedKmh": 5 }
+      },
+      "lunarNewYearSurcharge": {
+        "fare": 50,
+        "allDayNightRate": true,
+        "periods": [
+          { "start": "2026-02-14", "end": "2026-02-22" }
+        ]
+      }
+    },
+    {
+      "id": "hua",
+      "region": "花蓮縣",
+      "effectiveFrom": "2027-01-01",
+      "timezone": "Asia/Taipei",
+      "flagFall": { "meters": 1000, "fare": 120 },
+      "distanceIncrement": { "meters": 230, "fare": 5 },
+      "delayIncrement": { "seconds": 120, "fare": 5, "belowSpeedKmh": 5 },
+      "nightSurcharge": { "type": "none", "startHour": 22, "endHour": 6 },
+      "nightSchedule": {
+        "flagFall": { "meters": 834, "fare": 120 },
+        "distanceIncrement": { "meters": 192, "fare": 5 },
+        "delayIncrement": { "seconds": 100, "fare": 5, "belowSpeedKmh": 5 }
+      },
+      "lunarNewYearSurcharge": {
+        "fare": 50,
+        "allDayNightRate": true,
+        "periods": [
+          { "start": "2027-02-03", "end": "2027-02-10" }
+        ]
+      }
+    },
+    {
+      "id": "ttt",
+      "region": "臺東縣",
+      "effectiveFrom": "2026-09-01",
+      "timezone": "Asia/Taipei",
+      "flagFall": { "meters": 1000, "fare": 120 },
+      "distanceIncrement": { "meters": 230, "fare": 5 },
+      "delayIncrement": { "seconds": 120, "fare": 5, "belowSpeedKmh": 5 },
+      "nightSurcharge": { "type": "none", "startHour": 22, "endHour": 6 },
+      "nightSchedule": {
+        "flagFall": { "meters": 834, "fare": 120 },
+        "distanceIncrement": { "meters": 192, "fare": 5 },
+        "delayIncrement": { "seconds": 100, "fare": 5, "belowSpeedKmh": 5 }
+      },
+      "lunarNewYearSurcharge": {
+        "fare": 50,
+        "periods": [
+          { "start": "2026-02-13", "end": "2026-02-22" },
+          { "start": "2027-02-04", "end": "2027-02-10" }
+        ]
+      }
+    }
+  ]
+}
